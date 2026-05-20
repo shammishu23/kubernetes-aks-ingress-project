@@ -1,0 +1,18 @@
+# Vagrant files
+.vagrant/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# macOS files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Terraform
+*.tfstate
+*.tfstate.backup

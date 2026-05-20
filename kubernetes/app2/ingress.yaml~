@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+    name: suji-app-ingress
+    labels:
+      app: suji-app
+    namespace: sujiapp
+    annotations:
+      nginx.ingress.kubernetes.io/rewrite-target: /
+spec:
+  ingressClassName: nginx #webapprouting.kubernetes.azure.com
+  rules:
+  - host: afazo.xyz
+    http:
+      paths:
+      - path: /index
+        pathType: Prefix # Fixed: was path_type
+        backend:
+          service:
+            name: suji-app-service
+            port:
+              number: 80
