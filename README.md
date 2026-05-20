@@ -1,3 +1,6 @@
+
+<img width="481" height="1061" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/a902e2e5-c6f3-441b-801e-cd19265407c3" />
+
 # Azure AKS Kubernetes Deployment Project
 
 Description:
